@@ -1,0 +1,58 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F4F9FD;
+}
+
+body {
+  color: #3B566C;
+  font-size: 20px;
+}
+
+h1 {
+  color: #0F2C44;
+  font-size: 40px;
+}
+
+body {
+  line-height: 1.6;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  background-color: #E3F1FB;
+  border: 4px solid #155E93;
+  border-radius: 16px;
+}
+
+main {
+  padding: 24px;
+  margin: 24px;
+}
+
+main {
+  width: 640px;
+  max-width: 100%;
+  margin: 24px auto;
+}
+
+a {
+  color: #0F2C44;
+}
+
+a:hover {
+  color: #155E93;
+}
+
+a {
+  color: #0F2C44;
+}
+
+a:hover {
+  color: #155E93;
+}
